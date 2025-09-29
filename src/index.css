@@ -1,0 +1,81 @@
+
+/* estilos globales sencillos para que quede prolijo */
+
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+ .navbar {
+  min-height: 56px;
+}
+
+
+.nav-link {
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+  color: #fff;
+}
+
+
+/* --- Ajustes para el menú colapsado en pantallas pequeñas --- */
+@media (max-width: 767.98px) {
+  #navbarMenu.collapse.show {
+    display: flex !important;
+    flex-direction: column;
+    align-items: flex-start;   /* alinea todo a la izquierda */
+    padding: 0.75rem 1rem;
+  }
+
+  #navbarMenu .navbar-nav {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+    margin-bottom: 0.5rem;
+  }
+
+  #navbarMenu .nav-link {
+    width: 100%;
+    text-align: left;
+    padding: 0.5rem 0.5rem;
+    padding-left: 0.25rem;
+  }
+
+  #navbarMenu .logout-btn {
+    width: auto;
+    align-self: flex-start;
+    margin-left: 0.25rem;
+  }
+}
+
+/* Ajustes para el logo */
+.brand-logo {
+  height: 70px;       /* tamaño fijo en escritorio */
+  width: auto;        /* mantiene proporción */
+  object-fit: contain;
+}
+
+@media (max-width: 767.98px) {
+  .brand-logo {
+    height: 32px;     /* más chico en móviles */
+  }
+}
+
+/* Ajustes para el texto de la marca */
+.brand-text {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #fff;
+  white-space: nowrap; /* evita que se corte el texto al lado del logo */
+}
+
+
+

@@ -1,0 +1,28 @@
+
+[
+  { "id": 1, "nombre": "Empresa Alpha", "rut": "12345678-9", "email": "contacto@alpha.com", "estado": "Activo" },
+  { "id": 2, "nombre": "Comercial Beta", "rut": "98765432-1", "email": "ventas@beta.com", "estado": "Inactivo" },
+  { "id": 3, "nombre": "Soluciones Gamma", "rut": "20123456-7", "email": "info@gamma.com", "estado": "Activo" },
+  { "id": 4, "nombre": "Importadora Delta", "rut": "11223344-5", "email": "contacto@delta.com", "estado": "Activo" },
+  { "id": 5, "nombre": "Servicios Epsilon", "rut": "22334455-6", "email": "hola@epsilon.cl", "estado": "Inactivo" },
+  { "id": 6, "nombre": "Logística Zeta", "rut": "33445566-7", "email": "ventas@zeta.com", "estado": "Activo" },
+  { "id": 7, "nombre": "Comercial Eta", "rut": "44556677-8", "email": "info@eta.com", "estado": "Activo" },
+  { "id": 8, "nombre": "Distribuciones Theta", "rut": "55667788-9", "email": "ventas@theta.com", "estado": "Inactivo" },
+  { "id": 9, "nombre": "Producciones Iota", "rut": "66778899-0", "email": "contacto@iota.com", "estado": "Activo" },
+  { "id": 10, "nombre": "Alpha 2", "rut": "77889900-1", "email": "alpha2@alpha.com", "estado": "Activo" },
+  { "id": 11, "nombre": "Beta Solutions", "rut": "88990011-2", "email": "contact@betasolutions.com", "estado": "Inactivo" },
+  { "id": 12, "nombre": "Gamma Tech", "rut": "99001122-3", "email": "tech@gammatech.com", "estado": "Activo" },
+  { "id": 13, "nombre": "Delta Corp", "rut": "10111213-4", "email": "contact@deltacorp.com", "estado": "Activo" },
+  { "id": 14, "nombre": "Epsilon Trading", "rut": "12131415-6", "email": "sales@epsilontrading.com", "estado": "Inactivo" },
+  { "id": 15, "nombre": "Zeta Group", "rut": "13141516-7", "email": "info@zetagroup.com", "estado": "Activo" },
+  { "id": 16, "nombre": "Eta & Co", "rut": "14151617-8", "email": "hola@eta-co.com", "estado": "Activo" },
+  { "id": 17, "nombre": "Theta Logistics", "rut": "15161718-9", "email": "logistics@theta.com", "estado": "Inactivo" },
+  { "id": 18, "nombre": "Iota Studio", "rut": "16171819-0", "email": "studio@iota.com", "estado": "Activo" },
+  { "id": 19, "nombre": "Kappa Services", "rut": "17181920-1", "email": "contact@kappaservices.com", "estado": "Activo" },
+  { "id": 20, "nombre": "Lambda Corp", "rut": "18192021-2", "email": "info@lambdacorp.com", "estado": "Inactivo" },
+  { "id": 21, "nombre": "Mu Trading", "rut": "19192021-3", "email": "ventas@mutrading.com", "estado": "Activo" },
+  { "id": 22, "nombre": "Nu Internacional", "rut": "20212223-4", "email": "contacto@nuint.com", "estado": "Activo" },
+  { "id": 23, "nombre": "Xi Solutions", "rut": "21222324-5", "email": "support@xisolutions.com", "estado": "Inactivo" },
+  { "id": 24, "nombre": "Omicron Labs", "rut": "22232425-6", "email": "info@omicronlabs.com", "estado": "Activo" }
+]
+
